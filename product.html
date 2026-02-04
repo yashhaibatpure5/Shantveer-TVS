@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏍️ Products - Shantveer TVS</title>
+    <link rel="stylesheet" href="products.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🏍️</span>
+                <span class="logo-text">Shantveer TVS</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Our Motorcycles</h1>
+        <p>Discover the perfect ride that matches your spirit</p>
+    </section>
+
+    <!-- Products Container -->
+    <div class="container">
+        <!-- Product 1 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="rr310.jpg" alt="rr 310">
+                <div class="product-badge">Popular</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">APACHE RR 310</h3>
+                <p class="product-description">Timeless design meets modern engineering</p>
+                <div class="product-specs">
+                    <span class="spec">312.12cc</span>
+                    <span class="spec">Single Cylinder</span>
+                </div>
+                <div class="product-footer">
+                    <span class="price">₹2,57,740</span>
+                    <button class="btn-view" onclick="openModal('classic350')">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="rtr.jpg" alt="Classic Army 350">
+                <div class="product-badge">New</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">APACHE RTR 310</h3>
+                <p class="product-description">Military-inspired heritage motorcycle</p>
+                <div class="product-specs">
+                    <span class="spec">312.12cc</span>
+                    <span class="spec">Retro Style</span>
+                </div>
+                <div class="product-footer">
+                    <span class="price">₹2,22,740</span>
+                    <button class="btn-view" onclick="openModal('classicArmy')">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="ronin.jpg" alt="GT 650">
+                <div class="product-badge">Premium</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">RONIN</h3>
+                <p class="product-description">Cafe racer with twin-cylinder power</p>
+                <div class="product-specs">
+                    <span class="spec">225.9cc</span>
+                    <span class="spec">Single Cylinder</span>
+                </div>
+                <div class="product-footer">
+                    <span class="price">₹1,24,453</span>
+                    <button class="btn-view" onclick="openModal('gt650')">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="raider.jpeg" alt="Meteor 350">
+                <div class="product-badge">Cruiser</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">RAIDER</h3>
+                <p class="product-description">Easy cruising for all journeys</p>
+                <div class="product-specs">
+                    <span class="spec">124.8cc</span>
+                    <span class="spec">Cruiser</span>
+                </div>
+                <div class="product-footer">
+                    <span class="price">₹82,000</span>
+                    <button class="btn-view" onclick="openModal('meteor350')">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="radeon.jpeg" alt="Hunter 350">
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">RADEON</h3>
+                <p class="product-description">Urban roadster for city streets</p>
+                <div class="product-specs">
+                    <span class="spec">109.7cc</span>
+                    <span class="spec">Roadster</span>
+                </div>
+                <div class="product-footer">
+                    <span class="price">₹55,400</span>
+                    <button class="btn-view" onclick="openModal('hunter350')">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="ntorq.jpeg" alt="Bullet 350">
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">NTORQ 150</h3>
+                <p class="product-description">The original Royal Enfield legacy</p>
+                <div class="product-specs">
+                    <span class="spec">149.7cc</span>
+                    <span class="spec">Classic</span>
+                </div>
+                <div class="product-footer">
+                    <span class="price">₹1,09,400</span>
+                    <button class="btn-view" onclick="openModal('bullet350')">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="jupiter.jpeg" alt="Interceptor 650">
+                <div class="product-badge">Premium</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">JUPITER</h3>
+                <p class="product-description">Pure motorcycling performance</p>
+                <div class="product-specs">
+                    <span class="spec">125cc</span>
+                    <span class="spec">Single Cylinder</span>
+                </div>
+                <div class="product-footer">
+                    <span class="price">₹76,200</span>
+                    <button class="btn-view" onclick="openModal('interceptor650')">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="rtx.jpg" alt="Himalayan 450">
+                <div class="product-badge">Adventure</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">APACHE RTX</h3>
+                <p class="product-description">Built for adventure touring</p>
+                <div class="product-specs">
+                    <span class="spec">299.1cc</span>
+                    <span class="spec">ADV</span>
+                </div>
+                <div class="product-footer">
+                    <span class="price">₹1,99,000</span>
+                    <button class="btn-view" onclick="openModal('himalayan450')">View Details</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="iqube.jpeg" alt="Super Meteor 650">
+                <div class="product-badge">New</div>
+            </div>
+            <div class="product-info">
+                <h3 class="product-name">TVS IQUBE Electric</h3>
+                <p class="product-description">Premium cruiser experience</p>
+                <div class="product-specs">
+                    <span class="spec">212 IDC RANGE</span>
+                    <span class="spec">Cruiser</span>
+                </div>
+                <div class="product-footer">
+                    <span class="price">₹84,999</span>
+                    <button class="btn-view" onclick="openModal('supermeteor650')">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Popup -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Product">
+                </div>
+                <div class="modal-details">
+                    <h2 id="modalTitle">Product Name</h2>
+                    <p id="modalDescription">Product description goes here</p>
+                    
+                    <div class="detail-section">
+                        <h3>Specifications</h3>
+                        <ul id="modalSpecs">
+                            <!-- Specs will be added dynamically -->
+                        </ul>
+                    </div>
+                    
+                    <div class="detail-section">
+                        <h3>Features</h3>
+                        <ul id="modalFeatures">
+                            <!-- Features will be added dynamically -->
+                        </ul>
+                    </div>
+                    
+                    <div class="modal-price">
+                        <span class="price-label">Starting Price:</span>
+                        <span id="modalPrice" class="price-value">₹0</span>
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button class="btn-book">Book Test Ride</button>
+                        <button class="btn-brochure">Download Brochure</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Shantveer TVS. All Rights Reserved. | Built for riders, by riders</p>
+    </footer>
+
+    <script>
+        // Product Data
+        const productData = {
+            classic350: {
+                name: "APACHE RR 310",
+                image: "RR310.jpg",
+                description: "The RR 310 is the epitome of Royal Enfield's legacy. With its timeless design and modern engineering, it offers a perfect blend of nostalgia and contemporary performance.",
+                price: "₹2,57,740",
+                specs: [
+                    "Engine: 312.12cc, Single Cylinder",
+                    "Power: 20.2 bhp @ 6100 rpm",
+                    "Torque: 27 Nm @ 4000 rpm",
+                    "Fuel Tank: 13 Liters",
+                    "Weight: 195 kg"
+                ],
+                features: [
+                    "Classic retro styling",
+                    "LED tail light",
+                    "Dual-channel ABS",
+                    "Tubeless tyres",
+                    "Electric start"
+                ]
+            },
+            classicArmy: {
+                name: "APACHE RTR 310",
+                image: "rtr.jpg",
+                description: "Military-inspired design meets  legendary engineering. The APACHE RTR  pays homage to the brand's military heritage.",
+                price: "₹2,22,740",
+                specs: [
+                    "Engine: 312.12cc, Single Cylinder",
+                    "Power: 20.2 bhp @ 6100 rpm",
+                    "Torque: 27 Nm @ 4000 rpm",
+                    "Fuel Tank: 13 Liters",
+                    "Weight: 195 kg"
+                ],
+                features: [
+                    "Military green color scheme",
+                    "Classic round headlamp",
+                    "Comfortable seating",
+                    "Dual-channel ABS",
+                    "Premium build quality"
+                ]
+            },
+            gt650: {
+                name: "RONIN",
+                image: "ronin.jpg",
+                description: "A modern cafe racer that captures the spirit of the 1960s with contemporary performance. The RONIN is built for thrill-seekers.",
+                price: "₹1,24,453",
+                specs: [
+                    "Engine: 225.9cc, Single Cylinder",
+                    "Power: 47 bhp @ 7250 rpm",
+                    "Torque: 52 Nm @ 5250 rpm",
+                    "Fuel Tank: 12.5 Liters",
+                    "Weight: 202 kg"
+                ],
+                features: [
+                    "Single-cylinder engine",
+                    "Clip-on handlebars",
+                    "Rear-set footpegs",
+                    "Twin-pod instrument cluster",
+                    "Premium Pirelli tyres"
+                ]
+            },
+            meteor350: {
+                name: "RAIDER",
+                image: "raider.jpg",
+                description: "Easy cruising made easier. The TVS RAIDER is designed for relaxed riding with its comfortable ergonomics and smooth power delivery.",
+                price: "₹82,000",
+                specs: [
+                    "Engine: 124.8cc, Single Cylinder",
+                    "Power: 20.2 bhp @ 6100 rpm",
+                    "Torque: 27 Nm @ 4000 rpm",
+                    "Fuel Tank: 15 Liters",
+                    "Weight: 191 kg"
+                ],
+                features: [
+                    "Tripper Navigation",
+                    "Bluetooth connectivity",
+                    "Dual-channel ABS",
+                    "LED lighting",
+                    "Comfortable cruiser ergonomics"
+                ]
+            },
+            hunter350: {
+                name: "RADEON",
+                image: "radeon.jpg",
+                description: "The urban roadster designed for city streets. Agile, stylish, and perfect for daily commuting with a touch of  character.",
+                price: "₹1,49,900",
+                specs: [
+                    "Engine: 109.7cc, Single Cylinder",
+                    "Power: 20.2 bhp @ 6100 rpm",
+                    "Torque: 27 Nm @ 4000 rpm",
+                    "Fuel Tank: 13 Liters",
+                    "Weight: 181 kg"
+                ],
+                features: [
+                    "Lightweight chassis",
+                    "Urban roadster design",
+                    "Single-channel ABS",
+                    "Digital-analog instrument cluster",
+                    "Comfortable upright riding position"
+                ]
+            },
+            bullet350: {
+                name: "NTORQ 150",
+                image: "ntorq150.jpg",
+                description: "The original. The carries forward a legacy that began in 1932, representing pure motorcycling heritage.",
+                price: "₹1,09,400",
+                specs: [
+                    "Engine: 149.7cc, Single Cylinder",
+                    "Power: 19.8 bhp @ 5250 rpm",
+                    "Torque: 28 Nm @ 4000 rpm",
+                    "Fuel Tank: 13.5 Liters",
+                    "Weight: 192 kg"
+                ],
+                features: [
+                    "Iconic thump sound",
+                    "Classic styling",
+                    "Reliable performance",
+                    "Simple maintenance",
+                    "Timeless appeal"
+                ]
+            },
+            interceptor650: {
+                name: "JUPITER",
+                image: "jupiter.jpg",
+                description: "Pure motorcycling joy. The JUPITER offers classic styling with modern twin-cylinder performance for an unforgettable riding experience.",
+                price: "₹76,200",
+                specs: [
+                    "Engine: 125cc, Single Cylinder",
+                    "Power: 47 bhp @ 7250 rpm",
+                    "Torque: 52 Nm @ 5250 rpm",
+                    "Fuel Tank: 13.7 Liters",
+                    "Weight: 202 kg"
+                ],
+                features: [
+                    "Parallel twin engine",
+                    "Classic roadster design",
+                    "Comfortable seating",
+                    "Dual-channel ABS",
+                    "Chrome accents"
+                ]
+            },
+            himalayan450: {
+                name: "APACHE RTX",
+                image: "RTX.jpg",
+                description: "Built for adventure. The RTX is designed to conquer any terrain, from city streets to mountain passes.",
+                price: "₹1,99,000",
+                specs: [
+                    "Engine: 299.1cc, Single Cylinder",
+                    "Power: 40 bhp @ 8000 rpm",
+                    "Torque: 40 Nm @ 5500 rpm",
+                    "Fuel Tank: 17 Liters",
+                    "Weight: 196 kg"
+                ],
+                features: [
+                    "Adventure touring design",
+                    "Long travel suspension",
+                    "Tripper Dash navigation",
+                    "High ground clearance",
+                    "Dual-purpose tyres"
+                ]
+            },
+            supermeteor650: {
+                name: "TVS IQUBE Electric",
+                image: "iqube.jpg",
+                description: "The premium cruiser experience. TVS IQUBE Electric combines classic cruiser styling with modern electric motor technology.",
+                price: "₹84,999",
+                specs: [
+                    "Engine: 212 IDC RANGE, ELECTRIC MOTOR",
+                    "Power: 47 bhp @ 7250 rpm",
+                    "Torque: 52 Nm @ 5250 rpm",
+                    "Fuel Tank: 15.7 Liters",
+                    "Weight: 241 kg"
+                ],
+                features: [
+                    "Full-size cruiser design",
+                    "Tripper Dash Pro",
+                    "Premium upholstery",
+                    "Chrome detailing",
+                    "Comfortable touring ergonomics"
+                ]
+            }
+        };
+
+        // Open Modal Function
+        function openModal(productId) {
+            const modal = document.getElementById('productModal');
+            const product = productData[productId];
+            
+            if (product) {
+                document.getElementById('modalTitle').textContent = product.name;
+                document.getElementById('modalImage').src = product.image;
+                document.getElementById('modalDescription').textContent = product.description;
+                document.getElementById('modalPrice').textContent = product.price;
+                
+                // Add specs
+                const specsList = document.getElementById('modalSpecs');
+                specsList.innerHTML = '';
+                product.specs.forEach(spec => {
+                    const li = document.createElement('li');
+                    li.textContent = spec;
+                    specsList.appendChild(li);
+                });
+                
+                // Add features
+                const featuresList = document.getElementById('modalFeatures');
+                featuresList.innerHTML = '';
+                product.features.forEach(feature => {
+                    const li = document.createElement('li');
+                    li.textContent = feature;
+                    featuresList.appendChild(li);
+                });
+                
+                modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        // Close Modal Function
+        function closeModal() {
+            const modal = document.getElementById('productModal');
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            const modal = document.getElementById('productModal');
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+
+        // Mobile Menu Toggle
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
